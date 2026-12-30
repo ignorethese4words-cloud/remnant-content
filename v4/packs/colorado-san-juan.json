@@ -25,6 +25,50 @@
       "locationAccuracyMeters": null
     },
     {
+      "id": "CO-SAN-JUAN-PRIDE-OF-THE-WEST-MINE-CUNNINGHAM-GULCH",
+      "name": "Pride of the West Mine (Cunningham Gulch)",
+      "tier": "EXPLORE",
+      "state": "Colorado",
+      "county": "San Juan County",
+      "appReady": true,
+      "category": "MINE",
+      "location": "San Juan County",
+      "overview": [
+        "Pride of the West was a historic underground mine in Cunningham Gulch. Its history spans early district mining, a twentieth-century effort to consolidate operations with Green Mountain, and later geological and environmental studies. The identified feature is the documented first level, not the separate Howardsville mill. Historic workings are hazardous and this identification does not imply access."
+      ],
+      "timeline": [
+        {
+          "text": "USGS recorded mining activity.",
+          "year": "1899–1900"
+        },
+        {
+          "text": "Lease operations began with the new Green Mountain property.",
+          "year": "1916"
+        },
+        {
+          "text": "USGS geological mapping and revisit.",
+          "year": "1945–1946"
+        },
+        {
+          "text": "USGS water sampling at the first level.",
+          "year": "1998"
+        }
+      ],
+      "betaVisible": true,
+      "coordinates": {
+        "latitude": 37.80755,
+        "longitude": -107.57616
+      },
+      "moreHistory": [
+        "USGS documented activity in 1899 and 1900. In summer 1916 an eastern company began operations under a lease covering the Pride of the West and new Green Mountain properties, with a proposed underground connection. Geological investigators mapped the mine in 1945 and returned in 1946, describing a complex vein system. A later USGS watershed inventory identified the first level separately from nearby mills and recorded water sampling there in 1998."
+      ],
+      "componentType": "MINE",
+      "displayImages": [],
+      "contentUpdatedAt": "2026-12-29T12:14:06.611Z",
+      "locationPrecision": "mapped",
+      "locationAccuracyMeters": null
+    },
+    {
       "id": "CO-SAN-JUAN-RED-AND-BONITA-MINE",
       "name": "Red and Bonita Mine",
       "tier": "EXPLORE",
@@ -75,6 +119,6 @@
   ],
   "state": "Colorado",
   "county": "San Juan County",
-  "generatedAt": "2026-12-29T02:28:42.790Z",
+  "generatedAt": "2026-12-30T00:45:29.764Z",
   "schemaVersion": 1
 }
