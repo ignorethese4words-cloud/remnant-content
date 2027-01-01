@@ -2,6 +2,42 @@
   "id": "colorado-san-juan",
   "sites": [
     {
+      "id": "CO-SAN-JUAN-ADAMS-MINE-CEMENT-CREEK",
+      "name": "Adams Mine (Cement Creek, Bonita Peak)",
+      "tier": "EXPLORE",
+      "state": "Colorado",
+      "county": "San Juan County",
+      "appReady": true,
+      "category": "MINE",
+      "location": "San Juan County",
+      "overview": [
+        "This historic tungsten mine above Gladstone is known for hubnerite specimens. A 1998 reclamation study documented the underground crosscut and waste rock left by mining. The historic portal location does not establish present visibility or safe access."
+      ],
+      "timeline": [
+        {
+          "text": "Production reported by mineral locality record.",
+          "year": "1899"
+        },
+        {
+          "text": "Reclamation report documents mine workings and waste rock.",
+          "year": "1998"
+        }
+      ],
+      "betaVisible": true,
+      "coordinates": {
+        "latitude": 37.8998055555556,
+        "longitude": -107.642111111111
+      },
+      "moreHistory": [
+        "The Adams Mine was worked for tungsten, with production reported in 1899. Its crosscut intersected two veins, with most development concentrated on the second. The 1998 reclamation report documented an approximately 800 cubic yard waste pile and surviving rail associated with the workings. Mineral collectors also prized its hubnerite specimens, as described in Rock & Gem in 2020."
+      ],
+      "componentType": "MINE",
+      "displayImages": [],
+      "contentUpdatedAt": "2026-12-31T13:14:54.063Z",
+      "locationPrecision": "mapped",
+      "locationAccuracyMeters": null
+    },
+    {
       "id": "CO-SAN-JUAN-NATALIE-OCCIDENTAL-MINE",
       "name": "Natalie/Occidental Mine",
       "tier": "ID ONLY",
@@ -119,6 +155,6 @@
   ],
   "state": "Colorado",
   "county": "San Juan County",
-  "generatedAt": "2026-12-31T00:29:06.490Z",
+  "generatedAt": "2027-01-01T00:44:58.861Z",
   "schemaVersion": 1
 }
